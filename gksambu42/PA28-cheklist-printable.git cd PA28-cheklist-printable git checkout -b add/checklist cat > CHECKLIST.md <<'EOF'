@@ -1,0 +1,1 @@
+gksambu42/PA28-cheklist-printable.git cd PA28-cheklist-printable git checkout -b add/checklist cat > CHECKLIST.md <<'EOF'
